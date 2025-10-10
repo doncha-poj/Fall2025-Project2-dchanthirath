@@ -1,31 +1,95 @@
-html {
-  font-size: 14px;
-}
-
-@media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
-}
+/* site.css */
 
 body {
-  margin-bottom: 60px;
+    /* Requirement: Set the background of the page to an image */
+    background-image: url('https://images.unsplash.com/photo-1519420638722-a2a5749c32be?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 20px;
+    transition: background-image 0.5s ease-in-out; /* For smooth background changes */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background for readability */
+    padding: 30px;
+    border-radius: 15px;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+header h1 {
+    font-size: 3.5rem;
+    cursor: pointer; /* To indicate it's clickable for the background change */
+    margin-bottom: 20px;
 }
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+#query {
+    width: 60%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #4a90e2;
+    color: white;
+    margin: 5px;
+}
+
+    button:hover {
+        background-color: #357abd;
+    }
+
+/* Requirement: Set the visibility of the searchResults and time divs to hidden */
+#searchResults, #time {
+    display: none;
+}
+
+/* Styling for the search results container */
+#searchResults {
+    margin-top: 30px;
+    text-align: left;
+}
+
+/* Styling for each individual search result item */
+.result-item {
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+}
+
+    .result-item h3 {
+        margin: 0 0 5px 0;
+    }
+
+    .result-item a {
+        color: #87cefa; /* Light blue for links */
+        text-decoration: none;
+        font-size: 1.2rem;
+    }
+
+        .result-item a:hover {
+            text-decoration: underline;
+        }
+
+    .result-item p {
+        margin: 5px 0 0 0;
+        color: #ddd; /* Lighter gray for the snippet */
+    }
