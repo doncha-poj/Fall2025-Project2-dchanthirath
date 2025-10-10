@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>Fall2025_Project2_dchanthirath</RootNamespace>
+    <UserSecretsId>0f8990fe-74f2-4b98-993d-146afc16ebe1</UserSecretsId>
   </PropertyGroup>
 
 </Project>
