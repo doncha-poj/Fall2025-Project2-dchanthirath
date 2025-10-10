@@ -1,10 +1,48 @@
 ﻿<!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <title></title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awesome Sauce Search</title>
+
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/themes/smoothness/jquery-ui.css"
+          integrity="sha512-nR2h8b6ua/p9M/BzkrJ53Cxnlw2N7BNUtJ28bMgyMSfK6dS623FLNHA4SbZ4MvWLxxHCZbLmy00XyKk3ZR+FUg=="
+          crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/site.css">
+    <script src="js/site.js" defer></script>
 </head>
 <body>
+
+    <div class="container">
+
+        <header>
+            <h1>Awesome Sauce Search</h1>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input type="text" id="query" placeholder="Search the web...">
+                <button id="searchButton">Search</button>
+                <button id="luckyButton">I'm Feeling Lucky</button>
+            </div>
+
+            <button id="timeButton">Show Current Time</button>
+        </main>
+
+        <div id="searchResults"></div>
+
+    </div>
+
+    <div id="time" title="Current Time"></div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+            integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+            crossorigin="anonymous"></script>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.14.1/jquery-ui.min.js" 
+            integrity="sha512-MSOo1aY+3pXCOCdGAYoBZ6YGI0aragoQsg1mKKBHXCYPIWxamwOE7Drh+N5CPgGI5SA9IEKJiPjdfqWFWmZtRA==" 
+            crossorigin="anonymous"></script>
 
 </body>
 </html>
